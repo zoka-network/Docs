@@ -18,6 +18,20 @@ Updated **27 November 2026**: Testnet v3, proof v4 since block 10,000, node
 `source/build-brief.py` builds both PDFs with a headless Chrome:
 `python source/build-brief.py`.
 
+## Release brief — 28 November 2026
+
+Eight pages on the latest releases: STARK v4 (size, speed and the height-based
+activation), the wallet server for exchanges and its live test, and the mining
+and network work of 28 November (Zoka ID, a Stratum that only gives work to a
+node in step with the network, xmrig-proxy and the peer list). Node and CLI
+miner 5.1.4, ZSilent 5.1.6, ZKAPriv 4.1.1.
+
+- **[Technology Brief, 28 Nov 2026 — English](Zoka_Quantic_Technology_Brief_2026-11-28_EN.pdf)** (PDF)
+- **[Informe técnico, 28 nov 2026 — Español](Zoka_Quantic_Technology_Brief_2026-11-28_ES.pdf)** (PDF)
+
+`python source/build-update.py` builds both, with every figure taken from the
+node's repository.
+
 ## More documentation
 
 - [Whitepaper](https://zoka.network/ZOKA_Quantic_Whitepaper.pdf) and
@@ -36,7 +50,9 @@ poscuántica que hoy funciona como **testnet**: sus monedas no tienen valor. El
 informe técnico de cinco páginas está en
 [español](Zoka_Quantic_Technology_Brief_ES.pdf) y en
 [inglés](Zoka_Quantic_Technology_Brief_EN.pdf), actualizado al 27 de noviembre
-de 2026.
+de 2026. El informe de las últimas versiones, de ocho páginas y al 28 de
+noviembre, está en [español](Zoka_Quantic_Technology_Brief_2026-11-28_ES.pdf) y
+en [inglés](Zoka_Quantic_Technology_Brief_2026-11-28_EN.pdf).
 
 ---
 
