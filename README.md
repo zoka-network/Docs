@@ -82,6 +82,8 @@ hallazgos, 35.750 ZOKA), están en
 
 ---
 
+Created and maintained by **Natosh Zoka**. Creado y mantenido por **Natosh Zoka**.
+
 [zoka.network](https://zoka.network) ·
 [Wallet](https://wallet.zoka.network) ·
 [Explorer](https://zokascan.cc) ·
