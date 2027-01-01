@@ -30,9 +30,17 @@ Updated **27 November 2026**: Testnet v3, proof v4 since block 10,000, node
 `source/build-brief.py` builds both PDFs with a headless Chrome:
 `python source/build-brief.py`.
 
+## Technology Brief — 28 December 2026
+
+Eleven pages, from node 5.3.1 to 5.6.1: network and storage performance, the
+non-custodial mining pool, the security fixes of December and the mainnet
+rehearsals.
+
+- **[Technology Brief, 28 Dec 2026 — English](Zoka_Quantic_Technology_Brief_2026-12-28_EN.pdf)** (PDF)
+
 ## Release brief — 28 November 2026
 
-Eight pages on the latest releases: STARK v4 (size, speed and the height-based
+Eight pages on the releases of November: STARK v4 (size, speed and the height-based
 activation), the wallet server for exchanges and its live test, and the mining
 and network work of 28 November (Zoka ID, a Stratum that only gives work to a
 node in step with the network, xmrig-proxy and the peer list). Node and CLI
@@ -47,9 +55,8 @@ node's repository.
 ## More documentation
 
 - [Whitepaper](https://zoka.network/ZOKA_Quantic_Whitepaper.pdf) and
-  [litepaper](https://zoka.network/ZOKA_Quantic_Litepaper.pdf), version 2.7
-- [Internal security review](https://github.com/zoka-network/audit) of Testnet v3
-  (not a third-party audit; the external review is still to come)
+  [litepaper](https://zoka.network/ZOKA_Quantic_Litepaper.pdf), version 3.0
+- [Internal security review](https://github.com/zoka-network/audit) of Testnet v3, November 2026
 - [Exchange integration guide](https://github.com/zoka-network/zokanetwork/blob/main/docs/EXCHANGE-INTEGRATION.md)
 - [How to verify a release](https://github.com/zoka-network/zokanetwork/blob/main/docs/release-verification.md)
 
@@ -62,9 +69,11 @@ poscuántica que hoy funciona como **testnet**: sus monedas no tienen valor. El
 informe técnico de cinco páginas está en
 [español](Zoka_Quantic_Technology_Brief_ES.pdf) y en
 [inglés](Zoka_Quantic_Technology_Brief_EN.pdf), actualizado al 27 de noviembre
-de 2026. El informe de las últimas versiones, de ocho páginas y al 28 de
-noviembre, está en [español](Zoka_Quantic_Technology_Brief_2026-11-28_ES.pdf) y
+de 2026. El informe de las versiones de noviembre, de ocho páginas, está en [español](Zoka_Quantic_Technology_Brief_2026-11-28_ES.pdf) y
 en [inglés](Zoka_Quantic_Technology_Brief_2026-11-28_EN.pdf).
+
+El informe del 28 de diciembre (del nodo 5.3.1 al 5.6.1, once páginas) está en
+[inglés](Zoka_Quantic_Technology_Brief_2026-12-28_EN.pdf).
 
 Los resultados del programa de recompensas, Season 1 (20 ganadores, 28
 hallazgos, 35.750 ZOKA), están en
